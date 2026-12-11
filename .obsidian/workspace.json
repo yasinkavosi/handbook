@@ -13,7 +13,7 @@
             "state": {
               "type": "canvas",
               "state": {
-                "file": "Handout/IT/SOC/main.canvas",
+                "file": "Handout/programing/SQL/main.canvas",
                 "viewState": {
                   "x": 0,
                   "y": 0,
@@ -189,10 +189,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "71223984b1a0d17a",
+  "active": "91e1b0e0bb65611d",
   "lastOpenFiles": [
-    "Handout/IT/MCSA-MCSE/main.canvas",
+    "Handout/programing/SQL/Untitled.md",
+    "Handout/programing/SQL/main.canvas",
+    "Handout/programing/python/pro/main.canvas",
+    "Handout/programing/python/new-in_python/main.canvas",
+    "Handout/programing/python/pro",
     "Handout/IT/SOC/main.canvas",
+    "Handout/programing/python/new-in_python",
+    "Handout/IT/MCSA-MCSE/main.canvas",
     "Handout/IT/malware-analysis/main.canvas",
     "Handout/IT/Isabell/main.canvas",
     "Handout/IT/ESXI/main.canvas",
@@ -206,8 +212,6 @@
     "جزوه ها/IT/malware-analysis",
     "جزوه ها/IT/CCNA",
     "جزوه ها/IT/Isabell",
-    "جزوه ها/IT/MCSA-MCSE",
-    "جزوه ها/IT/CEH",
     "جزوه ها/soc/Untitled.md",
     "جزوه ها/Untitled.md"
   ]
